@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overthinking AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Overthinking AI 🧠</h1>
+        <p class="subtitle">What's on your mind?</p>
+        
+        <input type="text" id="userInput" placeholder="e.g. I said hi to my crush...">
+        
+        <div class="modes">
+            <button class="mode-btn active" data-mode="Anxiety">Anxiety 😰</button>
+            <button class="mode-btn" data-mode="Comedy">Comedy 😂</button>
+            <button class="mode-btn" data-mode="Dark">Dark 🦇</button>
+            <button class="mode-btn" data-mode="Philosophy">Philosophy 🧐</button>
+        </div>
+
+        <button id="generateBtn" class="primary-btn">Spiral!</button>
+
+        <div id="loading" class="hidden">
+            <div class="spinner"></div>
+            <p>Overthinking intensely...</p>
+        </div>
+
+        <div id="results" class="results-container"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

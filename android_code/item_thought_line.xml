@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:layout_marginBottom="8dp">
+
+    <!-- A small dot or brain emoji to make it look like a thought -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="💭"
+        android:textSize="20sp"
+        android:layout_marginEnd="12dp"
+        android:layout_gravity="center_vertical"/>
+
+    <TextView
+        android:id="@+id/thoughtLineTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Thought line goes here..."
+        android:textColor="#E0E0E0"
+        android:textSize="16sp"
+        android:background="@drawable/rounded_thought_bg"
+        android:padding="16dp"
+        android:layout_gravity="center_vertical"/>
+</LinearLayout>
