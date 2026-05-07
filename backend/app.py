@@ -13,6 +13,7 @@ CORS(app) # Allow requests from Android emulator / other origins
 # model = genai.GenerativeModel('gemini-pro')
 
 @app.route('/api/overthink', methods=['POST'])
+#we are doing some shitty work
 def generate_overthinking():
     data = request.json
     if not data or 'input_text' not in data or 'mode' not in data:
